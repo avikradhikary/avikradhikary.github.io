@@ -601,8 +601,8 @@
                             <div class="action-column">
                                 <div class="btn-group">
                                     <a href="assignments/Assignment6.pdf" target="_blank" class="btn btn-danger">Questions</a>
-                                    <!--<button class="btn btn-primary" onclick="openSubmissionModal()">Submit Assignment</button> -->
-                                   <button class="btn btn-disabled" disabled>submission link will be activated soon</button> 
+                                    <button class="btn btn-primary" onclick="openSubmissionModal()">Submit Assignment</button> 
+                                   <!--<button class="btn btn-disabled" disabled>submission link will be activated soon</button> -->
                                     <a href="" target="_blank" class="btn btn-success">Solutions</a>
                                 </div>
                               <!--  <div class="deadline-subtext">Deadline: 21 Oct, 2026. If there is no matrix code assigned to your student ID, please contact me through Wechat.</div>-->
@@ -725,17 +725,17 @@
         <div class="modal-header">
             <p class="course-code" style="margin-bottom: 4px;">LM34002001-01</p>
             <h2 style="font-size: 1.25rem; margin: 0 0 10px 0;">Matrix Analysis</h2>
-            <div class="assignment-badge" id="assignmentTitle">Assignment 5</div>
+            <div class="assignment-badge" id="assignmentTitle">Assignment 6</div>
             
             <div class="modal-notice">
-                <strong>Deadline:</strong> December 01, 2026 (23:59:59 CST / Beijing Time)<br>
+                <strong>Deadline:</strong> December 08, 2026 (23:59:59 CST / Beijing Time)<br>
                 Note: Only PDF files are accepted for submission.
             </div>
         </div>
 
         <!-- Closed notice container -->
         <div id="closedBanner" class="expired-banner" style="display: none;">
-            Submission deadline for Assignment 5 is over.
+            Submission deadline for Assignment 6 is over.
         </div>
 
         <!-- Form container -->
@@ -766,11 +766,11 @@
 const WORKER_URL = 'https://assignment-proxy.avikranjanadhikary.workers.dev/';
 
 // Current assignment details
-const ASSIGNMENT_NUM = "5";
+const ASSIGNMENT_NUM = "6";
 const ASSIGNMENT_FOLDER = `Assignment_${ASSIGNMENT_NUM}`;
 
-// Beijing Standard Time (UTC+8) ISO 8601 Timestamp: Dec 01, 2026
-const BEIJING_DEADLINE_ISO = "2026-12-01T23:59:59+08:00"; 
+// Beijing Standard Time (UTC+8) ISO 8601 Timestamp: Dec 08, 2026
+const BEIJING_DEADLINE_ISO = "2026-12-08T23:59:59+08:00"; 
 const DEADLINE = new Date(BEIJING_DEADLINE_ISO); 
 
 function checkDeadline() {
