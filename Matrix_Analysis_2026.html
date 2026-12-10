@@ -416,7 +416,7 @@
 
     <!-- Notice Box -->
     <div class="notice-box">
-        <strong>Notice: <em>Assignment 6</em> released. Deadline 08 Dec, 2026. End-Sem Exam is on January 5, 2027.
+        <strong>Notice: <em>Assignment 7</em> released. Deadline 15 Dec, 2026. End-Sem Exam is on January 5, 2027.
     </div>
 
     <!-- Class Slides -->
@@ -486,6 +486,11 @@
                         <td>02 Dec, 2026</td>
                         <td>Singular Value Decomposition</td>
                         <td><a href="slides/MatrixAnalysis10 2026.pdf" target="_blank" class="btn btn-danger">PDF</a></td>
+                    </tr>
+                    <tr>
+                        <td>09 Dec, 2026</td>
+                        <td>Image Compression, Pseudoinverse</td>
+                        <td><a href="slides/MatrixAnalysis11 2026.pdf" target="_blank" class="btn btn-danger">PDF</a></td>
                     </tr>
                 </tbody>
             </table>
@@ -601,6 +606,24 @@
                             <div class="action-column">
                                 <div class="btn-group">
                                     <a href="assignments/Assignment6.pdf" target="_blank" class="btn btn-danger">Questions</a>
+                                    <!--<button class="btn btn-primary" onclick="openSubmissionModal()">Submit Assignment</button>--> 
+                                   <button class="btn btn-disabled" disabled>submission link will be activated soon</button> 
+                                    <a href="" target="_blank" class="btn btn-success">Solutions</a>
+                                </div>
+                              <!--  <div class="deadline-subtext">Deadline: 21 Oct, 2026. If there is no matrix code assigned to your student ID, please contact me through Wechat.</div>-->
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>09 Dec, 2026</td>
+                        <td>
+                            <strong>Assignment 7</strong><br>
+                            <span style="font-size: 0.85rem; color: var(--text-muted);">Pseudoinverse</span>
+                        </td>
+                        <td>
+                            <div class="action-column">
+                                <div class="btn-group">
+                                    <a href="assignments/Assignment7.pdf" target="_blank" class="btn btn-danger">Questions</a>
                                     <button class="btn btn-primary" onclick="openSubmissionModal()">Submit Assignment</button> 
                                    <!--<button class="btn btn-disabled" disabled>submission link will be activated soon</button> -->
                                     <a href="" target="_blank" class="btn btn-success">Solutions</a>
@@ -766,11 +789,11 @@
 const WORKER_URL = 'https://assignment-proxy.avikranjanadhikary.workers.dev/';
 
 // Current assignment details
-const ASSIGNMENT_NUM = "6";
+const ASSIGNMENT_NUM = "7";
 const ASSIGNMENT_FOLDER = `Assignment_${ASSIGNMENT_NUM}`;
 
-// Beijing Standard Time (UTC+8) ISO 8601 Timestamp: Dec 08, 2026
-const BEIJING_DEADLINE_ISO = "2026-12-08T23:59:59+08:00"; 
+// Beijing Standard Time (UTC+8) ISO 8601 Timestamp: Dec 15, 2026
+const BEIJING_DEADLINE_ISO = "2026-12-15T23:59:59+08:00"; 
 const DEADLINE = new Date(BEIJING_DEADLINE_ISO); 
 
 function checkDeadline() {
