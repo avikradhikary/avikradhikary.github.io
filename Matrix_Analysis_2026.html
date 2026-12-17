@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#053741">
+  <title>Matrix Analysis · LM34002001-01 | Avik R. Adhikary</title>
+  <meta name="description" content="Autumn 2026 Matrix Analysis course materials at Southwest Jiaotong University. Lecture slides, assignments, solutions and reading list.">
+  <link rel="icon" type="image/svg+xml" href="assets/profile/mark.svg">
+  <link rel="preload" href="assets/profile/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/profile/site.css">
+  <style>
+    #submit-current {margin-top:12px}
+    .resource-links .submit-open {white-space:nowrap}
+    #assignments .resource-links {max-width:275px}
+    .closed-note, .submit-open:disabled {font-size:15px;color:#52686e;font-weight:600}
+    .submit-open:disabled {background:#edf1ef;cursor:default}
+    #submission [type=submit]:disabled {opacity:.65;cursor:progress}
+    #submission p {overflow-wrap:anywhere}
+    html:not(.js) #assignments .submit-open {display:none}
+    @media(max-width:1100px) and (min-width:741px){#assignments .resource-links{max-width:175px}}
+    @media(max-width:740px){#assignments .resource-links{max-width:100%}}
+  </style>
+</head>
+<body class="class-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap topbar">
+      <a class="wordmark" href="index.html#hero"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 44" width="47" height="40" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 37 18 6l15 31M21 37 36 6l15 31" stroke="#063842" stroke-width="5"/><path d="M4 29c8 0 8-5.5 16-5.5s8 5.5 16 5.5c4 0 8-2 11-4.6" stroke="#fff" stroke-width="7"/><path d="M4 29c8 0 8-5.5 16-5.5s8 5.5 16 5.5c4 0 8-2 11-4.6" stroke="#c43718" stroke-width="3.5"/></svg><span>Avik R. Adhikary</span></a>
+      <nav aria-label="Main" id="site-menu">
+          <a href="index.html#hero">Home</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#research">Research</a>
+          <a href="index.html#publications">Publications</a>
+          <a href="Matrix_Analysis_2026.html" aria-current="page">Teaching</a>
+          <a class="nav-mail" href="#contact"><svg class="icon i-mail" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.2 6.4 8.8 6.4 8.8-6.4"/></svg>Contact</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><svg class="icon i-menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg class="icon i-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M4 20 20 4"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="class-hero" id="hero" aria-labelledby="class-title">
+      <div class="wrap">
+        <p class="kicker">LM34002001-01 · Autumn 2026</p>
+        <h1 id="class-title">Matrix <span>Analysis</span></h1>
+        <p class="teacher">Avik Ranjan Adhikary</p>
+        <div class="class-info">
+          <p><svg class="icon i-clock" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg> Wednesdays, 9:50 am – 12:25 pm</p>
+          <p><svg class="icon i-loc" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.6 10c0 5.1-7.6 12-7.6 12S4.4 15.1 4.4 10a7.6 7.6 0 1 1 15.2 0Z"/><circle cx="12" cy="10" r="2.7"/></svg> Room 9136, Building 9, Xipu Campus</p>
+        </div>
+      </div>
+    </section>
+    <div class="wrap course-body">
+      <aside class="course-toc">
+        <nav aria-label="Course sections">
+          <a href="#slides">Lecture slides <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+          <a href="#assignments">Assignments <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+          <a href="#archive">Past assignments <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+          <a href="#references">References <svg class="icon i-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+        </nav>
+        <a class="office" href="mailto:avik.adhikary@swjtu.edu.cn"><svg class="icon i-mail" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.2 6.4 8.8 6.4 8.8-6.4"/></svg> Email the instructor</a>
+      </aside>
+      <div class="course-list">
+        <section class="notice" aria-labelledby="exam">
+          <svg class="icon i-calendar" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M4 10h16m-12 5h3"/></svg>
+          <div><h2 id="exam">Final exam · 5 January 2027</h2>
+          <p id="deadline-status">Enable JavaScript to check the submission deadline.</p>
+          <button type="button" class="submit-open" id="submit-current" hidden>Submit Assignment</button></div>
+        </section>
+      <section class="documents" id="slides" aria-labelledby="slides-heading">
+        <h2 id="slides-heading">Lecture slides</h2>
+        <ol>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 01</strong><span>16 Sep</span></div>
+            <div class="topic">Matrix notation and inverses</div><div class="resource-links"><a class="resource" href="slides/matrixanalysis1%202026.pdf" aria-label="PDF for Lecture 01, Matrix notation and inverses" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 02</strong><span>20 Sep</span></div>
+            <div class="topic">LU decomposition, RREF and the Gauss–Jordan method</div><div class="resource-links"><a class="resource" href="slides/matrixanalysis2%202026.pdf" aria-label="PDF for Lecture 02, LU decomposition, RREF and the Gauss–Jordan method" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 03</strong><span>23 Sep</span></div>
+            <div class="topic">PA = LU, vector spaces and subspaces</div><div class="resource-links"><a class="resource" href="slides/Matrixanalysis3%202026.pdf" aria-label="PDF for Lecture 03, PA = LU, vector spaces and subspaces" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 04</strong><span>27 Sep</span></div>
+            <div class="topic">Inner products, orthogonality and Gram–Schmidt QR decomposition</div><div class="resource-links"><a class="resource" href="slides/Matrixanalysis4%202026.pdf" aria-label="PDF for Lecture 04, Inner products, orthogonality and Gram–Schmidt QR decomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 05</strong><span>30 Sep</span></div>
+            <div class="topic">Row, column and null spaces. Projection onto a subspace</div><div class="resource-links"><a class="resource" href="slides/Matrixanalysis5%202026.pdf" aria-label="PDF for Lecture 05, Row, column and null spaces. Projection onto a subspace" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 06</strong><span>28 Oct</span></div>
+            <div class="topic">Change of basis and Givens rotations</div><div class="resource-links"><a class="resource" href="slides/Matrixanalysis6%202026.pdf" aria-label="PDF for Lecture 06, Change of basis and Givens rotations" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document special">
+            <div class="resource-meta"><strong>Midterm</strong><span>4 Nov</span></div>
+            <div class="topic">Midterm exam solutions</div><div class="resource-links"><a class="resource" href="slides/midsem2026ans.pdf" aria-label="PDF for Midterm, Midterm exam solutions" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 07</strong><span>11 Nov</span></div>
+            <div class="topic">Householder reflections</div><div class="resource-links"><a class="resource" href="slides/Matrixanalysis7%202026.pdf" aria-label="PDF for Lecture 07, Householder reflections" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 08</strong><span>18 Nov</span></div>
+            <div class="topic">Eigenvalues, eigenvectors and eigendecomposition</div><div class="resource-links"><a class="resource" href="slides/MatrixAnalysis8%202026.pdf" aria-label="PDF for Lecture 08, Eigenvalues, eigenvectors and eigendecomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 09</strong><span>25 Nov</span></div>
+            <div class="topic">Properties of eigenvalues and eigenvectors. Positive definite matrices</div><div class="resource-links"><a class="resource" href="slides/MatrixAnalysis9%202026.pdf" aria-label="PDF for Lecture 09, Properties of eigenvalues and eigenvectors. Positive definite matrices" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 10</strong><span>2 Dec</span></div>
+            <div class="topic">Singular value decomposition</div><div class="resource-links"><a class="resource" href="slides/MatrixAnalysis10%202026.pdf" aria-label="PDF for Lecture 10, Singular value decomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 11</strong><span>9 Dec</span></div>
+            <div class="topic">Image compression and the pseudoinverse</div><div class="resource-links"><a class="resource" href="slides/MatrixAnalysis11%202026.pdf" aria-label="PDF for Lecture 11, Image compression and the pseudoinverse" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Lecture 12</strong><span>16 Dec</span></div>
+            <div class="topic">Vector and matrix norms, complex matrices</div><div class="resource-links"><a class="resource" href="slides/MatrixAnalysis12%202026.pdf" aria-label="PDF for Lecture 12, Vector and matrix norms, complex matrices" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF</a></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="documents" id="assignments" aria-labelledby="assignments-heading">
+        <h2 id="assignments-heading">Assignments</h2>
+        <ol>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 1</strong><span>20 Sep</span></div>
+            <div class="topic">Matrix transposes and LU decomposition</div><div class="resource-links"><a class="resource" href="assignments/assignment1.pdf" aria-label="Questions for Assignment 1, Matrix transposes and LU decomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Questions</a><a class="resource" href="assignments/sol/Assignment1_Solution.pdf" aria-label="Solutions for Assignment 1, Matrix transposes and LU decomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Solutions</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 2</strong><span>30 Sep</span></div>
+            <div class="topic">CR decomposition and least squares</div><div class="resource-links"><a class="resource" href="assignments/assignment2.pdf" aria-label="Questions for Assignment 2, CR decomposition and least squares" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Questions</a><a class="resource" href="assignments/sol/Assignment2_Solution.pdf" aria-label="Solutions for Assignment 2, CR decomposition and least squares" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Solutions</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 3</strong><span>11 Nov</span></div>
+            <div class="topic">Givens rotations and Householder reflections</div><div class="resource-links"><a class="resource" href="assignments/assignment3.pdf" aria-label="Questions for Assignment 3, Givens rotations and Householder reflections" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Questions</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 4</strong><span>18 Nov</span></div>
+            <div class="topic">Eigenvalues, eigenvectors and eigendecomposition</div><div class="resource-links"><a class="resource" href="assignments/assignment4.pdf" aria-label="Questions for Assignment 4, Eigenvalues, eigenvectors and eigendecomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Questions</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 5</strong><span>25 Nov</span></div>
+            <div class="topic">Properties of eigenvalues and eigenvectors. Positive definite matrices</div><div class="resource-links"><a class="resource" href="assignments/assignment5.pdf" aria-label="Questions for Assignment 5, Properties of eigenvalues and eigenvectors. Positive definite matrices" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Questions</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 6</strong><span>2 Dec</span></div>
+            <div class="topic">Singular value decomposition</div><div class="resource-links"><a class="resource" href="assignments/Assignment6.pdf" aria-label="Questions for Assignment 6, Singular value decomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Questions</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 7</strong><span>9 Dec</span></div>
+            <div class="topic">Pseudoinverse</div><div class="resource-links"><a class="resource" href="assignments/Assignment7.pdf" aria-label="Questions for Assignment 7, Pseudoinverse" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Questions</a><span class="closed-note">Submissions closed</span></div>
+          </li>
+          <li class="document special">
+            <div class="resource-meta"><strong>Assignment 8</strong><span>16 Dec</span></div>
+            <div class="topic">Vector and matrix norms, complex matrices</div><div class="resource-links"><a class="resource" href="assignments/Assignment8.pdf" aria-label="Questions for Assignment 8, Vector and matrix norms, complex matrices" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Questions</a>
+              <!-- CURRENT SUBMISSION. Move this one button to the newest assignment row.
+                   Match its number to the row, then update the deadline in Beijing time. -->
+              <button type="button" class="submit-open"
+                      data-assignment="8"
+                      data-deadline="2026-12-22T23:59:59+08:00">
+                Submit Assignment
+              </button>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="documents" id="archive" aria-labelledby="archive-heading">
+        <h2 id="archive-heading">Past assignments with solutions</h2>
+        <ol>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 1</strong><span></span></div>
+            <div class="topic">Transposes, elementary row operations and LU decomposition</div><div class="resource-links"><a class="resource" href="assignments/Prev/prevassignment1.pdf" aria-label="Solved PDF for Assignment 1, Transposes, elementary row operations and LU decomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Solved PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 2</strong><span></span></div>
+            <div class="topic">PA = LU and linear independence</div><div class="resource-links"><a class="resource" href="assignments/Prev/prevassignment2.pdf" aria-label="Solved PDF for Assignment 2, PA = LU and linear independence" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Solved PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 3</strong><span></span></div>
+            <div class="topic">Least squares and Gram–Schmidt QR decomposition</div><div class="resource-links"><a class="resource" href="assignments/Prev/prevassignment3.pdf" aria-label="Solved PDF for Assignment 3, Least squares and Gram–Schmidt QR decomposition" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Solved PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 4</strong><span></span></div>
+            <div class="topic">Further problems on least squares</div><div class="resource-links"><a class="resource" href="assignments/Prev/prevassignment4.pdf" aria-label="Solved PDF for Assignment 4, Further problems on least squares" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Solved PDF</a></div>
+          </li>
+          <li class="document">
+            <div class="resource-meta"><strong>Assignment 5</strong><span></span></div>
+            <div class="topic">CR decomposition and Givens rotations</div><div class="resource-links"><a class="resource" href="assignments/Prev/prevassignment5.pdf" aria-label="Solved PDF for Assignment 5, CR decomposition and Givens rotations" target="_blank" rel="noopener"><svg class="icon i-download" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Solved PDF</a></div>
+          </li>
+        </ol>
+      </section>
+
+        <section class="documents" id="references">
+          <h2>References</h2>
+          <ul class="references">
+            <li>R. A. Horn and C. R. Johnson, <em>Matrix Analysis</em></li>
+            <li>G. H. Golub and C. F. Van Loan, <em>Matrix Computations</em></li>
+            <li>G. Strang, <em>Linear Algebra and Its Applications</em></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+    <dialog id="submission" aria-labelledby="submit-title">
+      <button class="dismiss" type="button" aria-label="Close submission form"><svg class="icon i-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M4 20 20 4"/></svg></button>
+      <p class="kicker">Matrix Analysis</p>
+      <h2 id="submit-title">Submit assignment</h2>
+      <p id="due-info"></p>
+      <form id="uploadForm">
+        <label>Full name<input id="studentName" required autocomplete="name"></label>
+        <label>Student ID<input id="studentId" required></label>
+        <label>Assignment PDF<input id="assignmentFile" type="file" accept="application/pdf" required></label>
+        <button class="btn primary" type="submit">Submit assignment <svg class="icon i-right" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12H20m-6-6 6 6-6 6"/></svg></button>
+      </form>
+      <p id="upload-status" role="status"></p>
+    </dialog>
+  </main>
+  <footer class="page-footer" id="contact">
+    <div class="wrap">
+      <div class="reach">
+        <div>
+          <h2>Course contact</h2>
+          <p>For questions about Matrix Analysis or assignment submissions, email me at</p>
+          <div class="email-line"><a href="mailto:avik.adhikary@swjtu.edu.cn">avik.adhikary@swjtu.edu.cn</a>
+          <button class="copy-btn only-js" type="button" data-copy="avik.adhikary@swjtu.edu.cn" aria-label="Copy email address" title="Copy email address"><svg class="icon i-copy" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12.5" height="13" rx="2"/><path d="M5 16H4a1.5 1.5 0 0 1-1.5-1.5V5A2 2 0 0 1 4.5 3h10A1.5 1.5 0 0 1 16 4.5V5"/></svg><svg class="icon i-check" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+        </div>
+        <address><strong>Avik Ranjan Adhikary</strong><br>Department of Mathematics<br>Southwest Jiaotong University<br>Chengdu, Sichuan, China</address>
+      </div>
+      <div class="endline"><span>© Avik Ranjan Adhikary</span><a href="#hero">Back to top <svg class="icon i-up" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a></div>
+    </div>
+  </footer>
+  <div id="copy-status" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+document.documentElement.classList.add("js");
+const one = selector => document.querySelector(selector);
+const all = selector => Array.from(document.querySelectorAll(selector));
+
+const menu = one("#site-menu");
+const toggle = one(".menu-button");
+function setMenu(open) {
+  menu.classList.toggle("open", open);
+  toggle.setAttribute("aria-expanded", String(open));
+}
+toggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+document.addEventListener("click", e => {
+  if (!toggle.contains(e.target)) setMenu(false);
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && menu.classList.contains("open")) {
+    setMenu(false);
+    toggle.focus();
+  }
+});
+document.addEventListener("focusin", e => {
+  if (!e.target.closest(".masthead")) setMenu(false);
+});
+matchMedia("(min-width:961px)").addEventListener("change", () => setMenu(false));
+function trackSections(selector) {
+  const links = all(selector);
+  const entries = links.filter(link => link.getAttribute("href").startsWith("#"))
+    .map(link => ({link, section:document.getElementById(link.hash.slice(1))})).filter(item => item.section);
+  if (!entries.length) return;
+  const paint = () => {
+    const threshold = one(".masthead").offsetHeight + 80;
+    let active = entries.filter(item => item.section.getBoundingClientRect().top <= threshold).pop();
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = entries[entries.length - 1];
+    for (const entry of entries) {
+      if (entry === active) entry.link.setAttribute("aria-current", "location");
+      else entry.link.removeAttribute("aria-current");
+    }
+  };
+  window.addEventListener("scroll", paint, {passive:true});
+  window.addEventListener("resize", paint);
+  paint();
+}
+trackSections(one(".class-page") ? ".course-toc nav a" : "#site-menu a");
+
+let toastTimer;
+for (const b of all(".copy-btn")) {
+  b.addEventListener("click", async () => {
+    let content = b.dataset.copy;
+    if (!content) {
+      const row = b.closest(".paper");
+      content = row.querySelector(".authors").textContent.trim() + ', “' + row.querySelector("h3").textContent.trim() + ',” ' + row.querySelector(".venue").textContent.trim();
+      const publisher = row.querySelector("h3 a");
+      if (publisher) content += " " + publisher.href;
+    }
+    try { await navigator.clipboard.writeText(content); }
+    catch {
+      const textArea=document.createElement("textarea");
+      textArea.value=content;
+      textArea.className="sr";
+      document.body.append(textArea);
+      textArea.select();
+      let copied = false;
+      try { copied = document.execCommand("copy"); } catch {}
+      textArea.remove();
+      b.focus({preventScroll:true});
+      if (!copied) { window.prompt("Copy this text",content); return; }
+    }
+    b.classList.add("copied");
+    one("#copy-status").textContent=b.dataset.copy?"Email address copied":"Citation copied";
+    clearTimeout(toastTimer);
+    setTimeout(()=>b.classList.remove("copied"),1800);
+    toastTimer=setTimeout(()=>{one("#copy-status").textContent=""},2000);
+  });
+}
+
+
+// Assignment settings live on the Submit Assignment button in the HTML above.
+(() => {
+  const endpoint = "https://assignment-proxy.avikranjanadhikary.workers.dev/";
+  const opener = document.querySelector("#assignments .submit-open");
+  if (!opener) return;
+  const quick = document.querySelector("#submit-current");
+  const form = document.querySelector("#uploadForm");
+  const dialog = document.querySelector("#submission");
+  const status = document.querySelector("#upload-status");
+  const send = form.querySelector("button[type=submit]");
+  const assignment = opener.dataset.assignment;
+  const deadline = Date.parse(opener.dataset.deadline);
+  const valid = /^[1-9]\d*$/.test(assignment) && Number.isFinite(deadline) &&
+    opener.closest("li").querySelector("strong").textContent.trim() === "Assignment " + assignment;
+  const localDate = valid ? new Intl.DateTimeFormat("en-GB", {
+    day:"numeric", month:"long", year:"numeric", hour:"2-digit", minute:"2-digit",
+    second:"2-digit", hourCycle:"h23", timeZone:"Asia/Shanghai"
+  }).format(deadline) : "";
+  const title = "Assignment " + assignment;
+  document.querySelector("#submit-title").textContent = title;
+  let timer, sending = false;
+  function refresh() {
+    clearTimeout(timer);
+    const left = deadline - Date.now();
+    const open = valid && left >= 0;
+    opener.disabled = !open;
+    opener.textContent = open ? "Submit Assignment" : "Submissions closed";
+    quick.hidden = !open;
+    quick.textContent = "Submit " + title;
+    form.hidden = !open;
+    document.querySelector("#due-info").textContent = open ?
+      "PDF only. Due " + localDate + " Beijing time." : "Submissions have closed.";
+    document.querySelector("#deadline-status").textContent = valid ?
+      title + (open ? " is due on " : " closed on ") + localDate + " Beijing time." :
+      "Submission details unavailable. Please contact the instructor.";
+    if (open) timer = setTimeout(refresh, Math.min(left + 1, 86400000));
+    return open;
+  }
+  function show() {
+    if (!refresh()) return;
+    if (!sending) status.textContent = "";
+    dialog.showModal();
+  }
+  opener.addEventListener("click", show);
+  quick.addEventListener("click", show);
+  dialog.querySelector(".dismiss").addEventListener("click", () => dialog.close());
+  document.addEventListener("visibilitychange", refresh);
+  window.addEventListener("pageshow", refresh);
+  refresh();
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (sending || !refresh()) return;
+    const name = document.querySelector("#studentName").value.trim();
+    const id = document.querySelector("#studentId").value.trim();
+    const file = document.querySelector("#assignmentFile").files[0];
+    if (!name || !id || !file || !/\.pdf$/i.test(file.name) || !file.size) {
+      status.textContent = "Enter your full name, student ID and a nonempty PDF file.";
+      return;
+    }
+    sending = send.disabled = true;
+    status.textContent = "Uploading your assignment…";
+    try {
+      const content = await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result.split(",")[1]);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+      if (!refresh()) {status.textContent = ""; return;}
+      const clean = text => text.replace(/[^a-zA-Z0-9]/g,"_");
+      const filename = "Assignment_" + assignment + "/" + clean(id) + "_Assignment" + assignment + "_" + clean(name) + ".pdf";
+      const result = await fetch(endpoint, {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({filename, content, studentName: name + " (" + id + ")"})
+      });
+      if (!result.ok) throw new Error();
+      form.reset();
+      status.textContent = "Assignment submitted successfully.";
+    } catch {
+      status.textContent = "Upload failed. Please try again or contact the instructor.";
+    } finally {
+      sending = send.disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>
